@@ -28,7 +28,7 @@ OptiRoute utilizes Mixed-Integer Linear Programming (MILP) to minimize total net
    ```bash
    python -m venv venv
     .\venv\Scripts\activate  # Windows
-    # source venv/bin/activate  # Mac/Linux
+    source venv/bin/activate  # Mac/Linux
 3. **Install dependencies:**
    ```bash
    pip install streamlit pandas pulp plotly pydeck
